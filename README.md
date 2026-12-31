@@ -2,7 +2,7 @@
 
 Where is a distributor losing sales, and what should it do?
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Findings
 - Wholesale growth hides a fall in other channels. Action: win back lapsed Chemists.
